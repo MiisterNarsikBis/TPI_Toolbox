@@ -7,6 +7,7 @@ import { EntityStatusColorizerModule } from '../modules/entityStatusColorizer/mo
 import { NewDayHistoryModule } from '../modules/newDayHistory/module';
 import { OperatingSystemModule } from '../modules/operatingSystem/module';
 import { RideHypeAsTextModule } from '../modules/rideHypeAsText/module';
+import { RideROIModule } from '../modules/rideROI/module';
 import { UpdateNotificationModule } from '../modules/updateNotification/module';
 import { ZoneFilterModule } from '../modules/zoneFilters/module';
 import { ZoneReorderModule } from '../modules/zoneReorder/module';
@@ -34,4 +35,5 @@ export function registerCommonModules(moduleManager: ModuleManager): void {
     moduleManager.register(new UpdateNotificationModule());
     moduleManager.register(new EnhancedPlanningModule());
     moduleManager.register(new ZoneReorderModule());
+    moduleManager.register(new RideROIModule());
 }
